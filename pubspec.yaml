@@ -17,7 +17,7 @@ dependencies:
   # BIP-39/32/44, secp256k1, endereços. Dart puro, sem dependências.
   blockchain_utils: 7.1.0
   # Decomposição Unicode (NFKD/NFC) para normalização das respostas.
-  unorm_dart: 0.3.3
+  unorm_dart: 0.3.4
   meta: ^1.15.0
   bitcoin_base: 7.3.0
   on_chain: 8.1.0
